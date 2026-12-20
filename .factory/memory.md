@@ -1,0 +1,1 @@
+- Target the current LTS .NET (net10.0) as net9.0 is out of support. Use only pinned stable NuGet versions, with no floating `*-*` ranges.
