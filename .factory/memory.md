@@ -1,0 +1,1 @@
+- Decision: target net11.0 (STS, supported until Nov 2028). Use stable NuGet packages only, pinned exactly, no '*-*' wildcards.
