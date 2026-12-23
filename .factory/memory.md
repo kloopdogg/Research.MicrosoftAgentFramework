@@ -1,0 +1,1 @@
+- Team policy: do not stay on out-of-support .NET runtimes (net9.0 ended May 2026); move to the current LTS (net10.0) when updating packages. Pin stable package versions instead of floating '*-*' prereleases.
